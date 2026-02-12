@@ -1,0 +1,17 @@
+.footerr{
+position: relative;
+left: px;
+text-align: center;
+height: 60px;
+top: 50px;
+background-color: blueviolet;
+width: 100%;
+color: #f1f5f9;
+border-radius: 5px;
+margin-top: 0px;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.footerr p{
+    padding-top: 25px;
+}

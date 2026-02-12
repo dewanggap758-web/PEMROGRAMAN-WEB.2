@@ -1,0 +1,328 @@
+
+
+
+
+.judul{
+    z-index: 2;
+    position: relative;
+    color: whitesmoke;
+    height: 110px;
+    justify-content: center;
+    display: block;
+    width: 100%;
+    cursor: pointer;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: blueviolet;
+    font-weight: 1000;
+    border-radius: 8px;
+;
+}
+
+.judul h1{
+    position: relative;
+    text-align: center;
+    top: 35px;
+}
+
+.dashboard {
+    display: flex;
+    border-radius: 8px;
+    position: relative;
+   height: 70px;
+    top: 10px;
+    background-color: bl;
+    gap: 15px;
+    box-shadow: 3px 3px 3px blueviolet;
+    justify-content: center;
+}
+
+.dashboard a {
+    position: relative;
+    justify-content: center;
+    display: flex;        
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    padding: 20px 45px;  
+    align-items: center;  
+    position: relative; 
+    height: 5px;
+    margin-top: 10px;   
+    background-color: transparent;
+    color: #111;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.dashboard a:hover {
+    background-color:blueviolet;
+    box-shadow: 3px 3px 1px #111;
+    color: white;
+    transform: translateY(-3px);  /* efek ngangkat */
+}
+
+.artikel{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+}
+
+.articel{
+     border: 1px solid blueviolet;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.articel:hover{
+    box-shadow: 0px 2px 3px blueviolet;
+    transform: translateY(-3px);
+}
+
+.articel img{
+    width:200px ;
+    border-radius: 8px;
+    position: relative;
+    top: -85px;
+    height: 200px;
+
+}
+
+.articel p{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:0px;
+    border-radius: 12px;
+    max-width: 800px;
+}
+
+
+/* artikel */
+/* Artikel wrapper */
+.artikel-wrapper {
+    margin-top: 20px;
+    border-radius: 20px;
+    background-color: #f1f5f9;
+    padding: 50px 20px;
+}
+
+/* Card artikel */
+.artikel-card {
+    background: white;
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+.artikel-card:hover{
+    transform: translateY(-3px);
+}
+/* Badge kategori */
+.badge {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* Judul */
+.artikel-card h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+/* Gambar */
+.artikel-card img {
+    width: 50%;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+/* Paragraf */
+.artikel-card p {
+    line-height: 1.8;
+    font-size: 16px;
+    color: #374151;
+    margin-bottom: 15px;
+}
+
+/* Navbar aktif */
+.dashboard a.active {
+    background-color: rgba(255,255,255,0.2);
+    border-radius: 8px;
+}
+
+/* footer */
+.footer{
+position: relative;
+left: px;
+text-align: center;
+height: 60px;
+top: 50px;
+background-color: blueviolet;
+width: 100%;
+color: #f1f5f9;
+border-radius: 5px;
+margin-top: -300px;
+font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.footer p{
+    padding-top: 25px;
+}
+
+/* .footerr{
+position: relative;
+left: 0px;
+text-align: center;
+height: 60px;
+top: 50px;
+background-color: #2563eb;
+width: 100%;
+}
+
+.footerr a{
+    padding-top: 2px;
+} */
+
+
+
+/* GALEERY */
+.galeri {
+    position: relative;
+    margin-top: 20px;
+    border-radius: 20px;
+    padding: 50px 20px;
+    background-color: #f8fafc;
+    text-align: center;
+}
+
+.galeri h2 {
+    margin-bottom: 60px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size: 28px;
+}
+
+.galeri-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 2fr));
+    gap: 130px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.galeri-grid img {
+    width: 300px;
+    border-radius: 12px;
+    object-fit: cover;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.galeri-grid img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+
+.kontak{
+    position: relative;
+    justify-content: center;
+    display: inline-block;
+    margin-top: 100px;
+    left: 650px;
+    background-color: blueviolet;
+    height: 250px;
+    padding-top: 250px;
+    padding-left: 250px;
+    border-radius: 10px;
+    width: 450px;
+    margin-left: -50px;
+    
+}
+
+
+.kontak h3{
+    position: relative;
+    top:-240px;
+    left: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: #f8fafc;
+}
+
+.gambar{
+    position: relative;
+    justify-content: center;
+    top: -400px;
+    left: 650px;
+    color: #f1f5f9;
+}
+
+.gambar a{
+    position: relative;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    top: -20px;
+    left: 10px;
+}
+
+.gambarr{
+    position: relative;
+    justify-content: center;
+    top: -375px;
+    left: 650px;
+    color: #f1f5f9;
+}
+
+.gambarr img{
+    position: relative;
+    width: 50px;
+}
+
+.gambarr a{
+    position: relative;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    top: -20px;
+    left: 10px;
+}
+
+
+.wa{
+     position: relative;
+    justify-content: center;
+    top: -400px;
+    left: 650px;
+    color: #f1f5f9;
+}
+
+.wa p{
+     position: relative;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    top: -54px;
+    left: 50px;
+}
+
+
+.mail{
+   position: relative;
+    justify-content: center;
+    top: -400px;
+    left: 650px;
+    color: #f1f5f9;  
+}
+
+.mail p{
+     position: relative;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    top: -54px;
+    left: 50px;
+}
+
+
